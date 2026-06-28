@@ -1,0 +1,35 @@
+import java.util.Scanner;
+
+public class SecurePassAnalyzer {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter Password: ");
+        String password = sc.nextLine();
+
+        int score = 0;
+
+        // Check password length
+        if (password.length() >= 8) {
+            score++;
+        }
+
+        // Check uppercase letter
+        if (password.matches(".[A-Z].")) {
+            score++;
+        }
+
+        // Check lowercase letter
+        if (password.matches(".[a-z].")) {
+            score++;
+        }
+
+        // Check number
+        if (password.matches(".[0-9].")) {
+            score++;
+        }
+
+        // Check special character
+        if (password.matches(".[!@#$%^&()_+\\-=…
